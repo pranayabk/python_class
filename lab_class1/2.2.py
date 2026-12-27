@@ -1,0 +1,14 @@
+# Multiplication, two kinds of division and remainders
+print(2*3)
+
+print(2*3+4)
+
+print(2+3*4)
+
+print(10/3)
+
+print(10//3)
+
+print(10%3)
+
+print(2**2)

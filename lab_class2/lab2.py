@@ -1,0 +1,6 @@
+x = input("Enter a number:")
+y = float(x)
+z = int(y)
+print(type(x), " = ", x)
+print(type(y), " = ", y)
+print(type(z), "= ", z)
